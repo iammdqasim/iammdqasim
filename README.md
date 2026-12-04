@@ -46,7 +46,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mdqasim.netlify.app-7C6FFF?style=for-the-badge&logo=vercel&logoColor=white)](https://mdqasim.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-qasim/)
-[![Email](https://img.shields.io/badge/Email-work.mdqasim%40gmail.com-0E0E14?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdqasim5911@gmail.com)
+[![Email](https://img.shields.io/badge/Email-mdqasim5911%40gmail.com-0E0E14?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdqasim5911@gmail.com)
 
 </div>
 
