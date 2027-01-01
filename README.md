@@ -144,7 +144,7 @@ I enjoy building and contributing to developer-focused projects.
 
 ---
 
-## 🐍 Contributions
+## 🐍 Contribution
 
 <div align="center">
 
